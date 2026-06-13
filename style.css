@@ -368,7 +368,7 @@
 .hero-overlay {
        position: absolute;
        inset: 0;
-       background: linear-gradient(180deg, rgba(10,31,68,.45) 0%, rgba(10,31,68,.35) 50%, rgba(10,31,68,.75) 100%);
+       background: rgba(10,31,68,.85);
        z-index: 2;
      }
     .hero-vignette {
